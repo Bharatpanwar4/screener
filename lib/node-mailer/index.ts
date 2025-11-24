@@ -23,10 +23,10 @@ export const sendWelcomeEmail = async ({
   );
 
   const mailOptions = {
-    from: `"Screener" <screener.pro>`,
+    from: `"Sigalist" <Sigalist.pro>`,
     to: email,
-    subject: `Welcome to Screener - your stock market toolkit is ready!`,
-    text: "Thanks for joining Screener",
+    subject: `Welcome to Sigalist - your stock market toolkit is ready!`,
+    text: "Thanks for joining Sigalist",
     html: htmlTemplate,
   };
 
@@ -48,10 +48,10 @@ export const sendNewsSummaryEmail = async ({
   ).replace("{{newsContent}}", newsContent);
 
   const mailOptions = {
-    from: `"Screener News" <screener.pro>`,
+    from: `"Sigalist News" <Sigalist.pro>`,
     to: email,
     subject: `📈 Market News Summary Today - ${date}`,
-    text: `Today's market news summary from Screener`,
+    text: `Today's market news summary from Sigalist`,
     html: htmlTemplate,
   };
 
